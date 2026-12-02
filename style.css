@@ -1,0 +1,1039 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman';
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #b8d5f0;
+    min-height: 100vh;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.floodbody {
+    background-image: 
+    linear-gradient(rgba(88, 88, 88, 0.527), 
+  rgba(88, 88, 88, 0.527)),
+    url("floodbg.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    background-color: #5a9bcf;
+    min-height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+} 
+.firebody {
+    background-image: 
+    linear-gradient(rgba(88, 88, 88, 0.527), 
+  rgba(88, 88, 88, 0.527)),
+    url("firebg.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.earthquakebody {
+    background-image: 
+        linear-gradient(rgba(11, 11, 11, 0.527), 
+      rgba(11, 11, 11, 0.527)),
+        url("earthquakebg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.typhoonbody {
+    background-image: 
+    linear-gradient(rgba(88, 88, 88, 0.527), 
+  rgba(88, 88, 88, 0.527)),
+    url("typhoonbg.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+/* Navigation Bar */
+header {
+    background-color: #32AEF3;
+    height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 35px;
+    flex-direction: row;
+    
+    
+}
+header nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.aboutbtn {
+    background-color: transparent;
+    padding: 5px;
+    border: solid 2px;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+ 
+}
+.aboutbtn:hover {
+    background-color: #000000;
+}
+.homebtn {
+    background-color: transparent;
+    padding: 5px;
+    border: solid 2px;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+ 
+}
+
+.homebtn:hover {
+    background-color: #000000;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo img {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* Navigation Links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #87B34F;
+    height: 262px;
+    width: 100%;
+    
+    text-align: center;
+    padding: 10px;
+    position: relative;
+   
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 25px;
+    color: white;
+    font-family: 'Times New Roman';
+}
+
+.hero h2 {
+    font-size: 38px;
+    font-weight: normal;
+}
+
+.hero p {
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    right: 0;
+    font-size: 19px;
+    line-height: 26px;
+    color: white;
+    font-family: 'Times New Roman';
+}
+
+.links {
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-top: 5%;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 10%;
+}
+.aboutlinks {
+    font-size: larger;
+}
+/* Disaster Buttons */
+fieldset{
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-top: 5%;
+    background: url(BGWEB.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    margin-bottom: 10%;
+}
+
+.disaster-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 62px;
+    padding: 47px 38px 10px;
+
+}
+.disaster-btn-ready {
+    background-color: transparent;
+    height: 56px;
+    border: none;
+    color: white;
+    font-size: 34px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+}
+.disaster-btn-flood {
+    background-color: white;
+    height: 56px;
+    border: none;
+    border-radius: 35px;
+    color: black;
+    font-size: 34px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: solid 2px;
+    border-color: #000000;
+}
+.disaster-btn-earthquake {
+    background-color: white;
+    height: 56px;
+    border: none;
+    border-radius: 35px;
+    color: black;
+    font-size: 34px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: solid 2px;
+    border-color: #000000;
+}
+.disaster-btn-typhoon {
+    background-color: white;
+    height: 56px;
+    border: none;
+    border-radius: 35px;
+    color: black;
+    font-size: 34px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: solid 2px;
+    border-color: #000000;
+}
+.disaster-btn-fire {
+    background-color: white;
+    height: 56px;
+    border: none;
+    border-radius: 35px;
+    color: black;
+    font-size: 34px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: solid 2px;
+    border-color: #000000;
+}
+
+.why > h1 {
+    text-align: center;
+    margin-right: 5%;
+    background-color: #082D50;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: white;
+    border-radius: 35px;
+    padding: 10px 38px 10px;
+}
+.why > p {
+    color: black;
+    background-color: white;
+    padding: 10px 10px 10px;
+    border-radius: 25px;
+    border: solid 2px;
+}    
+.why{
+    text-align: justify;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 5%;
+    font-size: larger;
+}
+.not > h1 {
+    text-align: center;
+    margin-left: 5%;
+    background-color: #082D50;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: white;
+    border-radius: 35px;
+    padding: 10px 38px 10px;    
+}
+.not > p {
+    color: black;
+    background-color: white;
+    padding: 10px 10px 10px;
+    border-radius: 25px;
+    border: solid 2px;
+}  
+
+.not{
+    text-align: justify;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 5%;
+    font-size: larger; 
+}
+.con{
+    text-align: justify;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    font-size: larger; 
+}
+.con > p {
+    color: black;
+    background-color: white;
+    padding: 10px 10px 10px;
+    border-radius: 25px;
+    border: solid 2px;
+} 
+
+.disaster-btn-flood:hover {
+    background-color: #55D9DF;
+    transform: scale(1.02);
+    color: white;
+}
+.disaster-btn-earthquake:hover {
+    background-color: #805000;
+    transform: scale(1.02);
+    color: white;
+}
+.disaster-btn-typhoon:hover {
+    background-color: #1800B5;
+    transform: scale(1.02);
+    color: white;
+}
+.disaster-btn-fire:hover {
+    background-color: #FFA21B;
+    transform: scale(1.02);
+    color: white;
+}
+.disaster-btn-ready:hover {
+    background-color: #000000;
+    transform: scale(1.02);
+
+}
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 23px;
+        gap: 8px;
+    }
+
+    .logo-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 28px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .disaster-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 30px 15px;
+    }
+
+    .disaster-btn {
+        font-size: 25px;
+    }
+}
+.hero {
+    background-image: 
+        linear-gradient(rgba(114, 114, 114, 0.55), 
+                        rgba(114, 114, 114, 0.55)),
+        url("disasterbg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 262px;
+
+    text-align: center;
+    padding: 10px;
+    position: relative;
+
+}
+footer {
+    background-color: #082D50;
+    color: white;
+    width: 100%;
+    text-align: center;
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+.footer-content {
+    padding: 30px 20px;
+}
+
+.footer-content h2 {
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    font-family: 'Times New Roman';
+}
+
+.footer-content p {
+    font-size: 15px;
+    margin: 7px 0;
+    color: #D5E5F2;
+}
+
+.footer-bottom {
+    background-color: #061F38;
+    padding: 15px;
+    font-size: 13px;
+    color: #B8C9D9;
+    
+}
+.checklist-page {
+    text-align: center;
+    padding: 0 15px 30px;
+    color: white;
+    
+}
+.checklist-page > p{
+
+    color: black;
+    text-align: justify;
+    margin-left: 10%;
+    margin-right: 10%;
+    font-size: large;
+
+}
+
+.checklist-page > h2 {
+    font-size: 26px;
+    margin: 3px 0 7px;
+    color: black;
+}
+.infoflood {
+    background-color: white;
+    padding: 10px 10px 10px;
+    border: solid 1.5px;
+    align-items: center;
+    text-align: justify;
+    color: #000000;
+    border-color: #000000;
+    border-radius: 5px;
+    margin-top: 2.5%;
+    margin-left:10% ;
+    margin-right:10% ;   
+} 
+.infoflood >h2{
+    text-align: center;
+}
+.infofire {
+    background-color: white;
+    padding: 10px 10px 10px;
+    border: solid 1.5px;
+    align-items: center;
+    text-align: justify;
+    color: #000000;
+    border-color: #000000;
+    border-radius: 5px;
+    margin-top: 2.5%;
+    margin-left:10% ;
+    margin-right:10% ;   
+} 
+.infofire >h2{
+    text-align: center;
+}
+.infoearthquake {
+    background-color: white;
+    padding: 10px 10px 10px;
+    border: solid 1.5px;
+    align-items: center;
+    text-align: justify;
+    color: #000000;
+    border-color: #000000;
+    border-radius: 5px;
+    margin-top: 2.5%;
+    margin-left:10% ;
+    margin-right:10% ;   
+} 
+.infoearthquake >h2{
+    text-align: center;
+}
+.infotyphoon {
+    background-color: white;
+    padding: 10px 10px 10px;
+    border: solid 1.5px;
+    align-items: center;
+    text-align: justify;
+    color: #000000;
+    border-color: #000000;
+    border-radius: 5px;
+    margin-top: 2.5%;
+    margin-left:10% ;
+    margin-right:10% ;   
+} 
+.infotyphoon >h2{
+    text-align: center;
+}
+.infoplan {
+    background-color: white;
+    padding: 10px 10px 10px;
+    border: solid 1.5px;
+    align-items: center;
+    text-align: justify;
+    color: #000000;
+    border-color: #000000;
+    border-radius: 5px;
+    margin-top: 2.5%;
+    margin-left:10% ;
+    margin-right:10% ;   
+} 
+.infoplan >h2{
+    text-align: center;
+}
+.checklist-box {
+    background-color: #5a9bcf;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 2.5%;
+    padding: 0 20px 5px;
+    border-radius: 28px;
+    text-align: center;
+    border: solid 2px;
+    border-color: #000000;
+}
+.checklist-box-fire {
+    background-color: #b99c3d;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 2.5%;
+    padding: 0 20px 5px;
+    border-radius: 28px;
+    text-align: center;
+    border: solid 2px;
+    border-color: #000000;
+
+}
+.checklist-box-earthquake {
+    background-color: #aa926f;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 2.5%;
+    padding: 0 20px 5px;
+    border-radius: 28px;
+    text-align: center;
+    border: solid 2px;
+    border-color: #000000;
+}
+.checklist-box-typhoon {
+    background-color: #256da9;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 2.5%;
+    padding: 0 20px 5px;
+    border-radius: 28px;
+    text-align: center;
+    border: solid 2px;
+    border-color: #000000;
+}
+
+.checklist-box h2 {
+    text-align: center;
+    font-size: 27px;
+    padding-left: 25px;
+    
+}
+
+.checklist-box label {
+    align-items: center;
+    display: block;
+    font-size: 21px;
+    margin: 3px 0;
+    text-align: center;
+}
+.checklist-box-fire label {
+    align-items: center;
+    display: block;
+    font-size: 21px;
+    margin: 3px 0;
+    text-align: center;
+}
+.checklist-box-earthquake label {
+    align-items: center;
+    display: block;
+    font-size: 21px;
+    margin: 3px 0;
+    text-align: center;
+}
+.checklist-box-typhoon label {
+    align-items: center;
+    display: block;
+    font-size: 21px;
+    margin: 3px 0;
+    text-align: center;
+}
+.checklist-box input {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.done-btn-flood {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background-color: #55D9DF;
+    color:white;
+    width: 150px;
+    height: 45px;
+    border-radius: 30px;
+    font-size: 24px;
+    cursor: pointer;
+    margin: auto;
+    border: solid 2px;
+}
+.done-btn-fire {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background-color: #FFA21B;
+    color:white;
+    width: 150px;
+    height: 45px;
+    border-radius: 30px;
+    font-size: 24px;
+    cursor: pointer;
+    margin: auto;
+    outline: none;
+    border: none;
+    border: solid 2px;
+}
+.done-btn-earthquake {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background-color: #805000;
+    width: 150px;
+    height: 45px;
+    border-radius: 30px;
+    font-size: 24px;
+    cursor: pointer;
+    margin: auto;
+    color: white;
+    border: solid 2px;
+}
+.done-btn-typhoon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background-color: #1800B5;
+    width: 150px;
+    height: 45px;
+    border-radius: 30px;
+    font-size: 24px;
+    cursor: pointer;
+    margin: auto;
+    color: white;
+    border: solid 2px;
+}
+.done-btn-plan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background-color: #51d17e;
+    width: 150px;
+    height: 45px;
+    border-radius: 30px;
+    font-size: 24px;
+    cursor: pointer;
+    margin: auto;
+    color: white;
+    margin-bottom: 2.5%;
+    border: solid 2px;
+}
+.done-btn-flood:hover {
+    background-color: #32C5CC;
+}
+.done-btn-fire:hover {
+    background-color: #dfb16d;
+}
+.done-btn-earthquake:hover {
+    background-color: #9a8565;
+}
+.done-btn-typhoon:hover {
+    background-color: #6a56e6;
+}
+.done-btn-plan:hover{
+    background-color: #81d69f;
+
+}
+.family-plan {
+    background-image: 
+        linear-gradient(rgba(2, 2, 2, 0.527), 
+      rgba(2, 2, 2, 0.527)),
+        url("planbg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    max-width: 650px;
+    min-height: 320px;
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 20px;
+    border: solid 2px ;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-color: #000000;
+    color: white;
+}
+
+/* Form Section */
+.plan-form {
+    width: 100%;
+}
+.plan-form {
+    width: 100%;
+}
+
+.plan-form h2 {
+    font-size: 21px;
+    margin-bottom: 2px;
+}
+
+.plan-form p {
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.plan-form label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.plan-form input,
+.plan-form textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    padding: 6px 10px;
+    font-size: 14px;
+    margin-bottom: 3px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.plan-form input {
+    height: 28px;
+}
+
+.plan-form textarea {
+    height: 55px;
+    resize: none;
+}
+
+/* Save Button */
+.plan-button {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plan-button button {
+    background-color: #55D9DF;
+    border: none;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 180px;
+    min-height: 53px;
+    padding: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.plan-button button:hover {
+    background-color: #35C5CE;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .family-plan {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .plan-form {
+        width: 100%;
+    }
+
+    .plan-button {
+        width: 100%;
+    }
+
+    .plan-button button {
+        width: 180px;
+    }
+}
+.message-box {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 600px;
+    height: 200px;
+    margin: 0 auto;
+    margin-top: 2.5%;
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    padding: 10px;
+    border: solid 2px;
+}
+
+.message-box h2 {
+    font-size: 25px;
+    margin: 0 0 5px;
+}
+
+.message-box h3 {
+    font-size: 25px;
+    margin: 0 0 23px;
+}
+
+.message-box p {
+    font-size: large;
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+    align-items: center;
+}
+
+.done-btn-prepared {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 25px;
+    width: 90%;
+    max-width: 323px;
+    height: 49px;
+    border-radius: 22px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5%;
+    transition: 0.3s;
+    border: solid 2px;
+}
+
+.done-btn-prepared:hover {
+    background-color: #35C5CC;
+}
+.feedback-box {
+    background-color: #E8F3E3;
+    width: 90%;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.feedback-box h2 {
+    margin-bottom: 10px;
+}
+
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 35px;
+    color: #ccc;
+    cursor: pointer;
+}
+
+.rating label:hover,
+.rating label:hover ~ label,
+.rating input:checked ~ label {
+    color: #E9A817;
+}
+
+.feedback-box textarea {
+    width: 100%;
+    height: 100px;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.feedback-box button {
+    background-color: #55D9DF;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 25px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.notification {
+    display: none;
+    background-color: #8BB64F;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.feedback-box:valid:has(button:focus) .notification {
+    display: block;
+}
+.video-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
